@@ -1,0 +1,6 @@
+{
+  "name": "Interactive 3D Japan Destination Explorer",
+  "description": "Explore stylized 3D dioramas of Mount Fuji, Tokyo Tower, and Tokyo Skytree with OpenPBR materials, fixed-timestep traversal, dynamic Time-of-Day lighting, and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
